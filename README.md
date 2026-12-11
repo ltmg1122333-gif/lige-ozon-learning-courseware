@@ -1,5 +1,7 @@
 # 跨境长安李哥 · Ozon 选品定价学习课件
 
+## Cross-Border Lige · Ozon Product Selection & Pricing Courseware
+
 选品、定价、物流、运营速查学习课件。
 
 打开 `index.html` 即可使用，无需安装。
